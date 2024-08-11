@@ -24,3 +24,6 @@
 | R3    | Puntualidad | Si un miembro del equipo no puede asistir a una reunión programada, debe notificar con al menos 2 horas de antelación y proponer un horario alternativo o estar de acuerdo con el resumen de la reunión proporcionado por otro miembro. |
 | R4    | Colaboración | Cada miembro del equipo debe informar cualquier obstáculo que afecte el desarrollo de sus tareas dentro de las primeras 24 horas después de identificarlo para permitir la búsqueda de soluciones conjuntas. |
 | R5    | Calidad del trabajo | Antes de cada entrega importante, se realizará una sesión de revisión interna donde cada miembro presentará su trabajo al equipo para recibir retroalimentación. Las observaciones deben ser corregidas antes de la entrega final. |
+
+### Acta constitución del proyecto
+[Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/o_ramirezb_uniandes_edu_co/EfRe7Mef3oBOiHF1_pOmSrMBng9uazbNnk2zsA0dZOXuFg?e=tEHX8S)
