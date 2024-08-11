@@ -1,0 +1,26 @@
+# MISW4501 - Proyecto final 1 - Wiki
+
+## Semana 1
+
+| Nombre del equipo | Grupo 3 |
+|-------------------|---------------------------------|
+| Horario de reuniones | Lunes 7:00 p.m. UTC -5 |
+
+### Conformación equipo
+
+| Apellidos | Nombres   | Correo uniandes             | Usuario github | ¿Es líder? |
+|-----------|-----------|----------------------------|----------------|------------|
+| Ramirez | Oscar | o.ramirezb@uniandes.edu.co | ORamirezBlanco | Sí |
+| Ballesteros Blanco | William | w.ballesteros@uniandes.edu.co | WillyBallesteros | No |
+| Hüg| Ricardo Nicolas | r.hug@uniandes.edu.co | rnhuni | No |
+| Angel Beltran | Luis Daniel | abuendia@uniandes.edu.co | langelb | No |
+
+### Reglas de funcionamiento
+
+| Regla | Categoría      | Descripción                                        |
+|-------|----------------|----------------------------------------------------|
+| R1    | Comunicación   | Toda comunicación entre los miembros del equipo debe realizarse a través de Slack. |
+| R2    | Puntualidad | Todos los miembros del equipo deben asistir a las reuniones de seguimiento en el horario establecido. |
+| R3    | Puntualidad | Si un miembro del equipo no puede asistir a una reunión programada, debe notificar con al menos 2 horas de antelación y proponer un horario alternativo o estar de acuerdo con el resumen de la reunión proporcionado por otro miembro. |
+| R4    | Colaboración | Cada miembro del equipo debe informar cualquier obstáculo que afecte el desarrollo de sus tareas dentro de las primeras 24 horas después de identificarlo para permitir la búsqueda de soluciones conjuntas. |
+| R5    | Calidad del trabajo | Antes de cada entrega importante, se realizará una sesión de revisión interna donde cada miembro presentará su trabajo al equipo para recibir retroalimentación. Las observaciones deben ser corregidas antes de la entrega final. |
