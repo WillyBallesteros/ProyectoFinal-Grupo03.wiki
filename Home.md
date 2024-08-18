@@ -31,9 +31,16 @@
 ## Semana 2
 
 ### 1- Documento de alcance
-EDT (Estructura de División del Trabajo) en formato árbol
+#### EDT (Estructura de División del Trabajo) en formato árbol
 [FormatoArbol](https://www.gloomaps.com/RH6cYR7mk7)
-EDT (Estructura de División del Trabajo) en formato tabular
+
+#### EDT (Estructura de División del Trabajo) en formato tabular
 
 
+### 2- Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en DevOps
+
+### 3- Documento de estrategia de pruebas
+
+### 4- Visión de arquitectura
+[VisionArquitectura](https://uniandes-my.sharepoint.com/personal/l_angelb_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fl%5Fangelb%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%20final%201%2FSemana%202%2FVisi%C3%B3n%20de%20Arquitectura%2Epdf&parent=%2Fpersonal%2Fl%5Fangelb%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%20final%201%2FSemana%202&ga=1)
 
