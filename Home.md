@@ -44,7 +44,7 @@
 ##### [HojaDeTrabajo_Pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/ETVPs3z8HvJNptBOLWYhmoMBHkQ7Zhuho2aCRH5hbl9hVw?e=apiMUM)
 
 ### 3- Documento de estrategia de pruebas
-#####[EstrategiaDePruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EewyCRsReytIkseFfXSze1kBywFIaz43beQ5r5Umw9fHEw?e=8tTrqf)
+##### [EstrategiaDePruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EewyCRsReytIkseFfXSze1kBywFIaz43beQ5r5Umw9fHEw?e=8tTrqf)
 
 ### 4- Visión de arquitectura
 ##### [VisionArquitectura](https://uniandes-my.sharepoint.com/personal/l_angelb_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fl%5Fangelb%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%20final%201%2FSemana%202%2FVisi%C3%B3n%20de%20Arquitectura%2Epdf&parent=%2Fpersonal%2Fl%5Fangelb%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%20final%201%2FSemana%202&ga=1)
