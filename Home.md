@@ -28,4 +28,12 @@
 ### Acta constitución del proyecto
 [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/o_ramirezb_uniandes_edu_co/EfRe7Mef3oBOiHF1_pOmSrMBng9uazbNnk2zsA0dZOXuFg?e=tEHX8S)
 
-## Semana 1
+## Semana 2
+
+### 1- Documento de alcance
+EDT (Estructura de División del Trabajo) en formato árbol
+[FormatoArbol](https://www.gloomaps.com/RH6cYR7mk7)
+EDT (Estructura de División del Trabajo) en formato tabular
+
+
+
