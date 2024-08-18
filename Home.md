@@ -41,7 +41,7 @@
 
 ### 2. Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en DevOps
 
-##### [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/ETVPs3z8HvJNptBOLWYhmoMBHkQ7Zhuho2aCRH5hbl9hVw?e=9ObSsW)
+##### [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/ETVPs3z8HvJNptBOLWYhmoMBHkQ7Zhuho2aCRH5hbl9hVw?e=qahumt)
 
 ### 3. Documento de estrategia de pruebas
 ##### [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/Ec5NNwCduQJLpLBW7m96iisBmvigXW_dvGoF39HiKO0VRA?e=J0DuK7)
