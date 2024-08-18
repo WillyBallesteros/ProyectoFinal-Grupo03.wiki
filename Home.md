@@ -30,23 +30,23 @@
 
 ## Semana 2
 
-### 1- Documento de alcance
+### 1. Documento de alcance
 #### EDT (Estructura de División del Trabajo) en formato árbol
-[FormatoArbol_Online](https://www.gloomaps.com/RH6cYR7mk7)
-[FormatoArbol_Imagen](https://uniandes-my.sharepoint.com/:i:/g/personal/l_angelb_uniandes_edu_co/Eefpwl0BDRZDvdONyfQLKR0BJ8AxPn_02WV4PUeM_-vJFQ?e=D6oyVC)
+##### [Formato árbol online](https://www.gloomaps.com/RH6cYR7mk7)
+##### [Formato árbol imagen](https://uniandes-my.sharepoint.com/:i:/g/personal/l_angelb_uniandes_edu_co/Eefpwl0BDRZDvdONyfQLKR0BJ8AxPn_02WV4PUeM_-vJFQ?e=D6oyVC)
 
 #### EDT (Estructura de División del Trabajo) en formato tabular
-##### [FormatoTabular_Pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EeMrIWs-SDdIlMZBdtMQKfkByENAxMl8Z5kIAsryNGzUcg?e=PQvxCe)
-##### [FormatoTabular_Excel](https://uniandes-my.sharepoint.com/:x:/g/personal/l_angelb_uniandes_edu_co/ETllez-rlVFKgOiuV9gv3kUBZj7h5TaNvLdYP5miz3TWBw?e=ZU43nu)
+##### [Formato tabular PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EeMrIWs-SDdIlMZBdtMQKfkByENAxMl8Z5kIAsryNGzUcg?e=PQvxCe)
+##### [Formato tabular Excel](https://uniandes-my.sharepoint.com/:x:/g/personal/l_angelb_uniandes_edu_co/ETllez-rlVFKgOiuV9gv3kUBZj7h5TaNvLdYP5miz3TWBw?e=ZU43nu)
 
-### 2- Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en DevOps
-##### [HojaDeTrabajo](https://uniandes-my.sharepoint.com/:w:/g/personal/l_angelb_uniandes_edu_co/ETjlLtyQ__VNiOTzFEQHg_oB829Fc_NuSWtAJJgvcLIM6Q?e=619ord)
-##### [HojaDeTrabajo_Pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/ETVPs3z8HvJNptBOLWYhmoMBHkQ7Zhuho2aCRH5hbl9hVw?e=apiMUM)
+### 2. Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en DevOps
 
-### 3- Documento de estrategia de pruebas
-##### [EstrategiaDePruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EewyCRsReytIkseFfXSze1kBywFIaz43beQ5r5Umw9fHEw?e=8tTrqf)
+##### [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/ETVPs3z8HvJNptBOLWYhmoMBHkQ7Zhuho2aCRH5hbl9hVw?e=9ObSsW)
 
-### 4- Visión de arquitectura
-##### [VisionArquitectura](https://uniandes-my.sharepoint.com/personal/l_angelb_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fl%5Fangelb%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%20final%201%2FSemana%202%2FVisi%C3%B3n%20de%20Arquitectura%2Epdf&parent=%2Fpersonal%2Fl%5Fangelb%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%20final%201%2FSemana%202&ga=1)
-##### [VisionArquitectura_Pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EfSAC2AFoABLtD5VfdgB7vIBS3AtbNRM9SWi-0Da3q1BDQ?e=qKzIh0)
+### 3. Documento de estrategia de pruebas
+##### [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/Ec5NNwCduQJLpLBW7m96iisBmvigXW_dvGoF39HiKO0VRA?e=J0DuK7)
+
+### 4. Visión de arquitectura
+
+##### [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EfSAC2AFoABLtD5VfdgB7vIBS3AtbNRM9SWi-0Da3q1BDQ?e=dZFF9l)
 
