@@ -27,3 +27,5 @@
 
 ### Acta constitución del proyecto
 [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/o_ramirezb_uniandes_edu_co/EfRe7Mef3oBOiHF1_pOmSrMBng9uazbNnk2zsA0dZOXuFg?e=tEHX8S)
+
+## Semana 1
