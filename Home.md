@@ -32,10 +32,12 @@
 
 ### 1- Documento de alcance
 #### EDT (Estructura de División del Trabajo) en formato árbol
-[FormatoArbol](https://www.gloomaps.com/RH6cYR7mk7)
+[FormatoArbol_Online](https://www.gloomaps.com/RH6cYR7mk7)
+[FormatoArbol_Imagen](https://uniandes-my.sharepoint.com/:i:/g/personal/l_angelb_uniandes_edu_co/Eefpwl0BDRZDvdONyfQLKR0BJ8AxPn_02WV4PUeM_-vJFQ?e=D6oyVC)
 
 #### EDT (Estructura de División del Trabajo) en formato tabular
-[FormatoTabular](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EeMrIWs-SDdIlMZBdtMQKfkByENAxMl8Z5kIAsryNGzUcg?e=PQvxCe)
+[FormatoTabular_Pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EeMrIWs-SDdIlMZBdtMQKfkByENAxMl8Z5kIAsryNGzUcg?e=PQvxCe)
+[FormatoTabular_Excel](https://uniandes-my.sharepoint.com/:x:/g/personal/l_angelb_uniandes_edu_co/ETllez-rlVFKgOiuV9gv3kUBZj7h5TaNvLdYP5miz3TWBw?e=ZU43nu)
 
 ### 2- Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en DevOps
 [HojaDeTrabajo](https://uniandes-my.sharepoint.com/:w:/g/personal/l_angelb_uniandes_edu_co/ETjlLtyQ__VNiOTzFEQHg_oB829Fc_NuSWtAJJgvcLIM6Q?e=619ord)
