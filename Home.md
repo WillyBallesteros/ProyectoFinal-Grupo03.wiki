@@ -69,10 +69,9 @@
 
 #### 2.3 Capacidad del grupo
 - Equipo de desarrollo 4 desarrolladores.
-- Sprint de 1 semana, total de sprints 7.
-- Cada desarrollador puede realizar un máximo de 6 puntos de historia por sprint.
-- Cada sprint el equipo estará realizando un total de 24 puntos de historia.
-- Para los 7 sprint tendremos un total de 168 puntos de historia.
+- Sprint inicial de 1 semana, 3 sprints de 2 semanas, total de sprints 4.
+- Cada desarrollador puede realizar un máximo de 7 puntos de historia por sprint.
+- Para los 4 sprint tendremos un total de 98 puntos de historia.
 
 ### 3. Documento de estrategia de pruebas
 
