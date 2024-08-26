@@ -50,3 +50,29 @@
 
 ##### [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EfSAC2AFoABLtD5VfdgB7vIBS3AtbNRM9SWi-0Da3q1BDQ?e=dZFF9l)
 
+## Semana 3
+
+### 1. Hoja de trabajo
+
+##### [Enlace]()
+##### [Jira]()
+
+### 2. Documento con historias de usuario
+
+##### [Enlace]()
+
+### 3. Documento de estrategia de pruebas
+
+##### [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/Ec5NNwCduQJLpLBW7m96iisBmvigXW_dvGoF39HiKO0VRA?e=J0DuK7)
+
+### 4. Definición de frameworks y ambientes
+
+##### [Enlace]()
+
+### 5. Plan de trabajo y tablero
+
+##### [Enlace]()
+
+### 6. Video
+
+##### [Enlace]()
