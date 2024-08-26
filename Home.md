@@ -54,24 +54,37 @@
 
 ### 1. Hoja de trabajo
 
-##### [Enlace]()
-##### [Jira]()
+##### [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/Ebp4gQXqQmFKhsM-qsVTnMQBjogWP8K2faQOTJVbe0Sb4A?e=wgq950)
+##### [Jira](https://uniandes-team-proyecto-final-03.atlassian.net/jira/software/projects/PFA3/boards/5/backlog)
 
 ### 2. Documento con historias de usuario
 
-##### [Enlace]()
+#### 2.1 Historias de usuario web y móvil priorizadas
+
+##### [Enlace](https://uniandes-team-proyecto-final-03.atlassian.net/jira/software/projects/PFG3/boards/2/backlog)
+
+#### 2.2 Historias de arquitectura priorizadas
+
+##### [Enlace](https://uniandes-team-proyecto-final-03.atlassian.net/jira/software/projects/PFA3/boards/5/backlog)
+
+#### 2.3 Capacidad del grupo
+- Equipo de desarrollo 4 desarrolladores.
+- Sprint de 1 semana, total de sprints 7.
+- Cada desarrollador puede realizar un máximo de 6 puntos de historia por sprint.
+- Cada sprint el equipo estará realizando un total de 24 puntos de historia.
+- Para los 7 sprint tendremos un total de 168 puntos de historia.
 
 ### 3. Documento de estrategia de pruebas
 
-##### [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/Ec5NNwCduQJLpLBW7m96iisBmvigXW_dvGoF39HiKO0VRA?e=J0DuK7)
+##### [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EdBIj2j_279Lq4_WeQQgUNYBoFXyJ4Pe4loE2lEhLQnKEg?e=BOZDRr)
 
 ### 4. Definición de frameworks y ambientes
 
-##### [Enlace]()
+##### [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EW_XR3IMNadHpIPvPHrDEY4BSB4lkMcp79giaPCV49RVxQ?e=Chfe46)
 
 ### 5. Plan de trabajo y tablero
 
-##### [Enlace]()
+##### [Enlace](https://uniandes-team-proyecto-final-03.atlassian.net/jira/software/projects/TPG3/boards/3)
 
 ### 6. Video
 
